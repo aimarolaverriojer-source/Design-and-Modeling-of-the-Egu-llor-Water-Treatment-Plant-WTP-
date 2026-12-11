@@ -41,3 +41,23 @@ My specific technical contributions include:
 *   Aimar Olaverri Ojer
 *   Guillermo Fernández Roncal
 MARK: 8,5/10 UPNA
+
+
+## Gallery
+
+**Kaplan turbine control architecture**
+
+![Kaplan turbine control architecture](images/turbina-1-control-kaplan.jpg)
+
+**Bode diagram of the pitch control model (MATLAB)**
+
+![Bode diagram of the pitch control model (MATLAB)](images/turbina-2-bode.jpg)
+
+**FEA of the Kaplan runner blade (von Mises)**
+
+![FEA of the Kaplan runner blade (von Mises)](images/turbina-3-fea-alabe.jpg)
+
+**Raw water flow at the Eguillor plant**
+
+![Raw water flow at the Eguillor plant](images/turbina-4-caudal.jpg)
+
